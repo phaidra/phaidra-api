@@ -7,3 +7,5 @@ lib/phaidra_directory/Phaidra/Directory/Bruckneruni.pm
 lib/phaidra_directory/Phaidra/Directory/univie.json
 templates/ir
 public/statistics
+config.bat
+node_modules
